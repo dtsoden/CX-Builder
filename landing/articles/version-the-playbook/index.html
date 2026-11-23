@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CBL2K7674N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CBL2K7674N');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your support agent's playbook needs a version number too</title>
+<meta name="description" content="A new cross-vendor spec gives every AI agent plugin a name and a version. Hold the procedures your support agent follows to the same rule, and test each change.">
+<link rel="canonical" href="https://cx-builder.com/articles/version-the-playbook/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://cx-builder.com/articles/version-the-playbook/">
+<meta property="og:site_name" content="CX-Builder">
+<meta property="og:title" content="Your support agent's playbook needs a version number too">
+<meta property="og:description" content="A new cross-vendor spec gives every AI agent plugin a name and a version. Hold the procedures your support agent follows to the same rule, and test each change.">
+<meta property="og:image" content="https://cx-builder.com/articles/version-the-playbook/images/hero-labeled-binders.webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="A row of blue ring binders on an office shelf, each spine labeled by hand with a name and date">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your support agent's playbook needs a version number too">
+<meta name="twitter:description" content="A new cross-vendor spec gives every AI agent plugin a name and a version. Hold the procedures your support agent follows to the same rule, and test each change.">
+<meta name="twitter:image" content="https://cx-builder.com/articles/version-the-playbook/images/hero-labeled-binders.webp">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Your support agent's playbook needs a version number too",
+  "description": "A new cross-vendor spec gives every AI agent plugin a name and a version. Hold the procedures your support agent follows to the same rule, and test each change.",
+  "image": "https://cx-builder.com/articles/version-the-playbook/images/hero-labeled-binders.webp",
+  "datePublished": "2026-11-23",
+  "dateModified": "2026-11-23",
+  "author": { "@type": "Person", "name": "David Soden" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CX-Builder",
+    "logo": { "@type": "ImageObject", "url": "https://cx-builder.com/cx-builder-dark.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://cx-builder.com/articles/version-the-playbook/" }
+}
+</script>
+
+<link rel="icon" type="image/png" href="/cx-avitar-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  :root {
+    --accent:#5CA7DC; --dark:#020C12; --dark-footer:#010810;
+    --ink:#12212B; --ink-soft:#4A5B66; --rule:#E2E8ED;
+  }
+  body { font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; background:#fff; color:var(--ink); -webkit-font-smoothing:antialiased; line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+  img { max-width:100%; height:auto; display:block; }
+  svg { width:100%; }
+
+  /* header / footer: dark, matches cx-builder.com */
+  .nav { background:rgba(2,12,18,0.96); border-bottom:1px solid rgba(255,255,255,0.06); position:sticky; top:0; z-index:50; }
+  .nav-inner { max-width:80rem; margin:0 auto; display:flex; align-items:center; justify-content:space-between; height:4rem; padding:0 1.5rem; }
+  .nav-logo { height:2.88rem; margin:-0.75rem 0; }
+  .nav-links { display:flex; align-items:center; gap:2rem; }
+  .nav-links a { font-size:0.875rem; color:rgba(255,255,255,0.6); transition:color .2s; }
+  .nav-links a:hover, .nav-links a.on { color:#fff; }
+  .nav-cta { border-radius:.5rem; padding:.5rem 1rem; font-size:.875rem; font-weight:600; background:var(--accent); color:var(--dark); }
+
+  .wrap { max-width:46rem; margin:0 auto; padding:0 1.5rem; }
+  .crumb { padding:2.5rem 0 1.25rem; font-size:.875rem; color:var(--ink-soft); }
+  .crumb a:hover { color:var(--accent); }
+
+  .kicker { font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem; }
+  h1 { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(2.1rem,5.5vw,3.1rem); font-weight:700; line-height:1.12; letter-spacing:-.015em; }
+  .standfirst { font-family:'Source Serif 4',Georgia,serif; font-style:italic; font-size:clamp(1.1rem,2.4vw,1.35rem); line-height:1.55; color:var(--ink-soft); margin-top:1.25rem; }
+
+  .byline { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;
+            border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); margin:2rem 0 2.5rem; padding:.9rem 0; font-size:.9rem; color:var(--ink-soft); }
+  .share-li { display:inline-flex; align-items:center; gap:.45rem; background:#0A66C2; color:#fff; font-weight:600; font-size:.8rem; padding:.5rem .85rem; border-radius:.375rem; }
+  .share-li:hover { background:#004182; }
+  .share-li svg { width:14px; height:14px; fill:currentColor; }
+
+  figure { margin:2.5rem 0; }
+  figure img { border-radius:.5rem; }
+  figcaption { font-size:.8rem; color:var(--ink-soft); margin-top:.6rem; }
+
+  h2 { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(1.5rem,3.2vw,1.9rem); font-weight:700; line-height:1.25; margin:2.75rem 0 1rem; }
+  p { margin-bottom:1.15rem; font-size:1.06rem; }
+  .wrap ul { margin:0 0 1.15rem 1.25rem; }
+  .wrap ul li { margin-bottom:.5rem; font-size:1.06rem; }
+  .wrap p a, .wrap li a { color:var(--accent); text-decoration:underline; text-underline-offset:2px; }
+
+  .box { background:var(--dark); color:#fff; border-radius:.75rem; padding:1.75rem; margin:2.75rem 0; }
+  .box h3 { font-size:1.05rem; font-weight:700; margin-bottom:.6rem; }
+  .box p { color:rgba(255,255,255,0.72); margin-bottom:0; font-size:1rem; }
+
+  .more { border-top:1px solid var(--rule); margin-top:3rem; padding:1.5rem 0 4rem; display:flex; gap:1.5rem; flex-wrap:wrap; font-size:.9rem; }
+  .more a { color:var(--accent); }
+
+  .footer { background:var(--dark-footer); color:rgba(255,255,255,0.55); padding:2.5rem 1.5rem; }
+  .footer-inner { max-width:80rem; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; font-size:.85rem; }
+  .footer-links { display:flex; gap:1.5rem; }
+  .footer-links a:hover { color:#fff; }
+  .footer-logo { height:2rem; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/"><img class="nav-logo" src="/cx-builder-dark.png" alt="CX-Builder"></a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#install">Install</a>
+      <a href="/articles/" class="on">Articles</a>
+      <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a href="/#install" class="nav-cta">Get Started</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="crumb"><a href="/articles/">&larr; All articles</a></div>
+
+  <div class="kicker">Governance &bull; Field note</div>
+  <h1>Your support agent's playbook needs a version number too</h1>
+  <p class="standfirst">Amazon, Microsoft, OpenAI and others have agreed on one package format for an AI agent's skills and tools, and the file at the top of every package carries a version number. Most support teams couldn't tell you which version of the refund procedure their agent followed last Tuesday.</p>
+  <div class="byline">
+    <span>David Soden &bull; 5 min read &bull; 23 November 2026</span>
+    <a class="share-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcx-builder.com%2Farticles%2Fversion-the-playbook%2F" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+      Share on LinkedIn
+    </a>
+  </div>
+
+  <figure>
+    <img src="images/hero-labeled-binders.webp" width="1600" height="900" alt="A row of blue ring binders on an office shelf, each spine labeled by hand with a name and date">
+    <figcaption>If nobody wrote the date on the spine, nobody can tell you which edition was in use.</figcaption>
+  </figure>
+
+  <h2>What happened</h2>
+  <p>In August, Vercel announced Agent Plugins 1.0, a specification for packaging an AI agent's skills and tool connections so one package works across several products. Amazon, Cursor, Microsoft and OpenAI are among the companies behind it, and the work sits with the Linux Foundation's Agentic AI Foundation. <a href="https://www.theregister.com/devops/2026/08/07/ai-titans-to-tidy-agent-frontier-with-plugin-prescription/5285017" target="_blank" rel="noopener noreferrer">The Register's write-up</a> covers the details.</p>
+  <p>A plugin is one folder. At the top sits a small manifest file with the plugin's name, its version and the schema it follows. Skills, the written procedures an agent follows, go in a subfolder. The settings for MCP servers, which connect the agent to outside systems, go in a single file beside them. The same folder is meant to load in VS Code, Cursor, GitHub Copilot, ChatGPT, Codex and Kiro. Version 1.0 is deliberately narrow and leaves experimental features for later. For most businesses this is plumbing that will turn up inside tools they already use, and nothing needs to change this week because of it.</p>
+
+  <h2>Why this matters to your business</h2>
+  <p>The part worth borrowing is the version field. The people who wrote the spec assumed that what an agent knows how to do will change, and that anyone running it needs to know which edition they have. Software teams take that for granted. Support teams running an AI agent mostly haven't caught up.</p>
+  <p>Take a complaint that could land three weeks from now. A customer says your agent promised a full refund on a used item. Your return policy changed on the 4th, someone edited the agent's instructions on the 6th, and the conversation happened on the 5th. With no version on the instructions and no record of which version handled the chat, nobody can say whether the agent followed the old policy, the new one or neither. A five-minute check turns into an argument, and the usual way out is to pay the refund and move on. The same gap blocks the fix. If last week's edit made answers worse, you can only go back to the version before it if someone kept it.</p>
+
+  <figure>
+    <img src="images/checking-the-proof.webp" width="1400" height="787" alt="Two hands flattening a freshly printed newspaper proof on a print shop table while it is checked" loading="lazy">
+    <figcaption>Printers check a proof before the run. An edit to your agent deserves the same look before customers see it.</figcaption>
+  </figure>
+
+  <h2>Why this is a CX-Builder use case</h2>
+  <p>Treating the agent's procedures as a release comes down to a few habits. Every change gets a number and a note. Every change is tested against real questions before customers see it. And every conversation can be traced back to whatever was live at the time. None of that waits on the new spec. It needs a place to build the agent where those habits are cheap enough that people keep them.</p>
+  <p>In CX-Builder the agent's behavior lives in one flow: its instructions, the documents it searches, the tools it can call and the approval steps around them. A flow exports as a single file, and because CX-Builder is self-hosted, those files can sit in your own version history next to the policy documents they come from. Before a change goes live, the evaluations feature runs the flow against a saved set of real customer questions and scores the answers, and if the flow has been edited since the last run, the evaluation is flagged as out of date. Each agentflow run is logged with the instructions the model received and the tools it called. A human-in-the-loop step can hold refunds or account changes until a person approves them.</p>
+
+  <figure>
+    <img src="images/packed-and-labeled.webp" width="1400" height="787" alt="A person behind a warehouse shelf of sealed cardboard boxes, one marked fragile, handle with care" loading="lazy">
+    <figcaption>Package each change, label it, and keep the last one on the shelf in case you need it back.</figcaption>
+  </figure>
+
+  <h2>What this looks like if you build it</h2>
+  <p>A builder keeps the support agent as an agentflow, with the return policy and help articles in a document store. After each edit they export the flow, commit it with a version number and a one-line note on what changed, and rerun an evaluation dataset of fifty or so real past questions, comparing scores with the previous version. Only a flow that scores at least as well gets imported into production. The version number also goes into the agent's instructions, so it appears in every logged run and ties each conversation to the edition that answered it. If a new version misbehaves, the previous file is one import away.</p>
+
+  <div class="box">
+    <h3>The takeaway</h3>
+    <p>Before the end of the quarter, give your support agent's instructions a version number and keep every past version somewhere you control. Build a test set from fifty real customer questions and run it before each change goes live. When the next disputed answer comes in, you should be able to name the version that gave it within five minutes.</p>
+  </div>
+
+  <div class="more">
+    <a href="/articles/">All articles</a>
+    <a href="/#install">Install CX-Builder</a>
+    <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <img class="footer-logo" src="/cx-builder-dark.png" alt="CX-Builder">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/articles/">Articles</a>
+      <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://ainews.davidsoden.com/" target="_blank" rel="noopener noreferrer">AI News</a>
+    </div>
+    <span>&copy; 2026 CX-Builder</span>
+  </div>
+</footer>
+
+</body>
+</html>
