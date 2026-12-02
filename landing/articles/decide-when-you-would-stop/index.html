@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CBL2K7674N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CBL2K7674N');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Decide when you would pause your AI agent before it ships</title>
+<meta name="description" content="OpenAI paused work on a model after its own tests crossed a line it set in advance. Your support agent needs the same: stop rules written before launch.">
+<link rel="canonical" href="https://cx-builder.com/articles/decide-when-you-would-stop/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://cx-builder.com/articles/decide-when-you-would-stop/">
+<meta property="og:site_name" content="CX-Builder">
+<meta property="og:title" content="Decide when you would pause your AI agent before it ships">
+<meta property="og:description" content="OpenAI paused work on a model after its own tests crossed a line it set in advance. Your support agent needs the same: stop rules written before launch.">
+<meta property="og:image" content="https://cx-builder.com/articles/decide-when-you-would-stop/images/hero-emergency-stop.webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="A red emergency stop button under a clear lift-up cover on a steel panel">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Decide when you would pause your AI agent before it ships">
+<meta name="twitter:description" content="OpenAI paused work on a model after its own tests crossed a line it set in advance. Your support agent needs the same: stop rules written before launch.">
+<meta name="twitter:image" content="https://cx-builder.com/articles/decide-when-you-would-stop/images/hero-emergency-stop.webp">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Decide when you would pause your AI agent before it ships",
+  "description": "OpenAI paused work on a model after its own tests crossed a line it set in advance. Your support agent needs the same: stop rules written before launch.",
+  "image": "https://cx-builder.com/articles/decide-when-you-would-stop/images/hero-emergency-stop.webp",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "author": { "@type": "Person", "name": "David Soden" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CX-Builder",
+    "logo": { "@type": "ImageObject", "url": "https://cx-builder.com/cx-builder-dark.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://cx-builder.com/articles/decide-when-you-would-stop/" }
+}
+</script>
+
+<link rel="icon" type="image/png" href="/cx-avitar-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  :root {
+    --accent:#5CA7DC; --dark:#020C12; --dark-footer:#010810;
+    --ink:#12212B; --ink-soft:#4A5B66; --rule:#E2E8ED;
+  }
+  body { font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; background:#fff; color:var(--ink); -webkit-font-smoothing:antialiased; line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+  img { max-width:100%; height:auto; display:block; }
+  svg { width:100%; }
+
+  /* header / footer: dark, matches cx-builder.com */
+  .nav { background:rgba(2,12,18,0.96); border-bottom:1px solid rgba(255,255,255,0.06); position:sticky; top:0; z-index:50; }
+  .nav-inner { max-width:80rem; margin:0 auto; display:flex; align-items:center; justify-content:space-between; height:4rem; padding:0 1.5rem; }
+  .nav-logo { height:2.88rem; margin:-0.75rem 0; }
+  .nav-links { display:flex; align-items:center; gap:2rem; }
+  .nav-links a { font-size:0.875rem; color:rgba(255,255,255,0.6); transition:color .2s; }
+  .nav-links a:hover, .nav-links a.on { color:#fff; }
+  .nav-cta { border-radius:.5rem; padding:.5rem 1rem; font-size:.875rem; font-weight:600; background:var(--accent); color:var(--dark); }
+
+  .wrap { max-width:46rem; margin:0 auto; padding:0 1.5rem; }
+  .crumb { padding:2.5rem 0 1.25rem; font-size:.875rem; color:var(--ink-soft); }
+  .crumb a:hover { color:var(--accent); }
+
+  .kicker { font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem; }
+  h1 { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(2.1rem,5.5vw,3.1rem); font-weight:700; line-height:1.12; letter-spacing:-.015em; }
+  .standfirst { font-family:'Source Serif 4',Georgia,serif; font-style:italic; font-size:clamp(1.1rem,2.4vw,1.35rem); line-height:1.55; color:var(--ink-soft); margin-top:1.25rem; }
+
+  .byline { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;
+            border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); margin:2rem 0 2.5rem; padding:.9rem 0; font-size:.9rem; color:var(--ink-soft); }
+  .share-li { display:inline-flex; align-items:center; gap:.45rem; background:#0A66C2; color:#fff; font-weight:600; font-size:.8rem; padding:.5rem .85rem; border-radius:.375rem; }
+  .share-li:hover { background:#004182; }
+  .share-li svg { width:14px; height:14px; fill:currentColor; }
+
+  figure { margin:2.5rem 0; }
+  figure img { border-radius:.5rem; }
+  figcaption { font-size:.8rem; color:var(--ink-soft); margin-top:.6rem; }
+
+  h2 { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(1.5rem,3.2vw,1.9rem); font-weight:700; line-height:1.25; margin:2.75rem 0 1rem; }
+  p { margin-bottom:1.15rem; font-size:1.06rem; }
+  .wrap ul { margin:0 0 1.15rem 1.25rem; }
+  .wrap ul li { margin-bottom:.5rem; font-size:1.06rem; }
+  .wrap p a, .wrap li a { color:var(--accent); text-decoration:underline; text-underline-offset:2px; }
+
+  .box { background:var(--dark); color:#fff; border-radius:.75rem; padding:1.75rem; margin:2.75rem 0; }
+  .box h3 { font-size:1.05rem; font-weight:700; margin-bottom:.6rem; }
+  .box p { color:rgba(255,255,255,0.72); margin-bottom:0; font-size:1rem; }
+
+  .more { border-top:1px solid var(--rule); margin-top:3rem; padding:1.5rem 0 4rem; display:flex; gap:1.5rem; flex-wrap:wrap; font-size:.9rem; }
+  .more a { color:var(--accent); }
+
+  .footer { background:var(--dark-footer); color:rgba(255,255,255,0.55); padding:2.5rem 1.5rem; }
+  .footer-inner { max-width:80rem; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; font-size:.85rem; }
+  .footer-links { display:flex; gap:1.5rem; }
+  .footer-links a:hover { color:#fff; }
+  .footer-logo { height:2rem; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/"><img class="nav-logo" src="/cx-builder-dark.png" alt="CX-Builder"></a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#install">Install</a>
+      <a href="/articles/" class="on">Articles</a>
+      <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a href="/#install" class="nav-cta">Get Started</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="crumb"><a href="/articles/">&larr; All articles</a></div>
+
+  <div class="kicker">Governance &bull; Field note</div>
+  <h1>Decide when you would pause your AI agent before it ships</h1>
+  <p class="standfirst">OpenAI set a line for its own model before testing it, and slowed down when the model may have crossed it. A support agent needs the same kind of rule, written while nobody is under pressure.</p>
+
+  <div class="byline">
+    <span>David Soden &bull; 5 min read &bull; 2 December 2026</span>
+    <a class="share-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcx-builder.com%2Farticles%2Fdecide-when-you-would-stop%2F" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+      Share on LinkedIn
+    </a>
+  </div>
+
+  <figure>
+    <img src="images/hero-emergency-stop.webp" width="1600" height="900" alt="A red emergency stop button under a clear lift-up cover on a steel panel">
+    <figcaption>The stop button was installed, labelled and tested long before anyone needed it.</figcaption>
+  </figure>
+
+  <h2>What happened</h2>
+  <p>OpenAI paused some internal work on Astra, a model it has not released, after its own evaluation found large gains in agentic coding and cybersecurity, <a href="https://thehackernews.com/2026/08/openais-next-ai-model-astra-shows-cyber.html" target="_blank" rel="noopener noreferrer">The Hacker News reported</a>. The company said it could not rule out that Astra meets its "Critical" cyber threshold, which it defines as being able to find and build zero-day exploits on its own or run new kinds of attack against hardened systems.</p>
+  <p>The response was a list of containment steps: isolated testing, restricted network access, encrypted model files, sandboxed execution, and monitors that read the model's reasoning and interrupt actions that look risky. The report calls it the first time an AI lab has publicly committed to slowing its own work over cyber risk.</p>
+  <p>The part worth copying happened before any of that. OpenAI had written down, ahead of the test, what result would make it slow down. When the result arrived, the decision had already been made.</p>
+
+  <h2>Why this matters to your business</h2>
+  <p>Your support agent will never write an exploit. It does issue refunds, change delivery addresses, unlock accounts and quote policy. And most teams running one have never written down what would make them switch it off.</p>
+  <p>So the stop decision happens live. Say the agent starts promising a returns window you shortened last spring. Someone has to argue the problem is big enough. Someone else points out that the queue will flood if the bot goes quiet. While the meeting runs, the agent keeps answering, and a few hundred customers now hold the wrong promise in writing.</p>
+  <p>A rule agreed in advance turns that argument into a lookup. The threshold was set calmly, by the people who own the risk. The rule also has to say where the conversations go once you pull the switch, because a pause with no fallback is an outage with a nicer name.</p>
+
+  <figure>
+    <img src="images/exit-sign-planned-route.webp" width="1400" height="788" alt="A lit green emergency exit sign with a running figure and an arrow, mounted under a dark ceiling" loading="lazy">
+    <figcaption>Everyone knows where to go when the alarm sounds because someone decided it on a quiet day.</figcaption>
+  </figure>
+
+  <h2>Why this is a CX-Builder use case</h2>
+  <p>A working pause needs three parts: a trigger you can measure, a switch that works without a software release, and a route for the customers already mid-conversation. All three belong inside the agent's flow, which is where CX-Builder puts them.</p>
+  <p>A checker step reads each action the agent proposes before it runs and holds anything outside your rules for a person to approve. That is the small-business version of OpenAI's reasoning monitor, pointed at refunds and account changes instead of exploits. The limits it checks against, such as the largest refund the agent may give, live in one place that the flow reads on every turn. A pause setting sits at the very start of the flow, and when someone turns it on, every new conversation goes straight to your human queue with the history attached.</p>
+  <p>Every run is traced, so the triggers can be written in numbers you already collect: how many actions the checker held this hour, how many customers asked for a person, how often the agent quoted a policy document that has been retired.</p>
+
+  <figure>
+    <img src="images/support-team-taking-over.webp" width="1400" height="788" alt="A customer service agent in a headset taking notes at his desk while a colleague behind him talks on a call" loading="lazy">
+    <figcaption>When the agent pauses, the people who pick up the work should already know it is coming.</figcaption>
+  </figure>
+
+  <h2>What this looks like if you build it</h2>
+  <p>One agentflow. The first node checks a pause variable and, if it is set, sends the conversation to a human handoff. Otherwise the agent runs as normal, but any tool call that changes a customer record passes through a condition step that compares it against limits held in variables, and anything outside them stops at a human-in-the-loop approval. A changed variable applies from the next conversation, so pausing the agent is a settings change rather than a deploy.</p>
+  <p>The execution traces give you the hold rate and handoff rate over time, which is what your written triggers point at.</p>
+
+  <div class="box">
+    <h3>The takeaway</h3>
+    <p>This quarter, write three lines for your support agent: the result that pauses it, the person allowed to pause it, and where conversations go while it is paused. Then flip the switch once on a quiet afternoon and time how long it takes a customer to reach a person.</p>
+  </div>
+
+<div class="more">
+    <a href="/articles/">All articles</a>
+    <a href="/#install">Install CX-Builder</a>
+    <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <img class="footer-logo" src="/cx-builder-dark.png" alt="CX-Builder">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/articles/">Articles</a>
+      <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://ainews.davidsoden.com/" target="_blank" rel="noopener noreferrer">AI News</a>
+    </div>
+    <span>&copy; 2026 CX-Builder</span>
+  </div>
+</footer>
+
+</body>
+</html>
