@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CBL2K7674N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CBL2K7674N');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>"Which one should I buy?" Make your agent check the spec</title>
+<meta name="description" content="A product summary said one thing about a $1,900 phone and the maker's page said another. Your sales chat faces the same trap, so make it answer from the spec.">
+<link rel="canonical" href="https://cx-builder.com/articles/one-letter-in-the-spec/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://cx-builder.com/articles/one-letter-in-the-spec/">
+<meta property="og:site_name" content="CX-Builder">
+<meta property="og:title" content="&quot;Which one should I buy?&quot; Make your agent check the spec">
+<meta property="og:description" content="A product summary said one thing about a $1,900 phone and the maker's page said another. Your sales chat faces the same trap, so make it answer from the spec.">
+<meta property="og:image" content="https://cx-builder.com/articles/one-letter-in-the-spec/images/hero-phone-in-sand.webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="A smartphone and a pair of sunglasses half buried in beach sand">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="&quot;Which one should I buy?&quot; Make your agent check the spec">
+<meta name="twitter:description" content="A product summary said one thing about a $1,900 phone and the maker's page said another. Your sales chat faces the same trap, so make it answer from the spec.">
+<meta name="twitter:image" content="https://cx-builder.com/articles/one-letter-in-the-spec/images/hero-phone-in-sand.webp">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "\"Which one should I buy?\" Make your agent check the spec",
+  "description": "A product summary said one thing about a $1,900 phone and the maker's page said another. Your sales chat faces the same trap, so make it answer from the spec.",
+  "image": "https://cx-builder.com/articles/one-letter-in-the-spec/images/hero-phone-in-sand.webp",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "author": { "@type": "Person", "name": "David Soden" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CX-Builder",
+    "logo": { "@type": "ImageObject", "url": "https://cx-builder.com/cx-builder-dark.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://cx-builder.com/articles/one-letter-in-the-spec/" }
+}
+</script>
+
+<link rel="icon" type="image/png" href="/cx-avitar-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  :root {
+    --accent:#5CA7DC; --dark:#020C12; --dark-footer:#010810;
+    --ink:#12212B; --ink-soft:#4A5B66; --rule:#E2E8ED;
+  }
+  body { font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; background:#fff; color:var(--ink); -webkit-font-smoothing:antialiased; line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+  img { max-width:100%; height:auto; display:block; }
+  svg { width:100%; }
+
+  /* header / footer: dark, matches cx-builder.com */
+  .nav { background:rgba(2,12,18,0.96); border-bottom:1px solid rgba(255,255,255,0.06); position:sticky; top:0; z-index:50; }
+  .nav-inner { max-width:80rem; margin:0 auto; display:flex; align-items:center; justify-content:space-between; height:4rem; padding:0 1.5rem; }
+  .nav-logo { height:2.88rem; margin:-0.75rem 0; }
+  .nav-links { display:flex; align-items:center; gap:2rem; }
+  .nav-links a { font-size:0.875rem; color:rgba(255,255,255,0.6); transition:color .2s; }
+  .nav-links a:hover, .nav-links a.on { color:#fff; }
+  .nav-cta { border-radius:.5rem; padding:.5rem 1rem; font-size:.875rem; font-weight:600; background:var(--accent); color:var(--dark); }
+
+  .wrap { max-width:46rem; margin:0 auto; padding:0 1.5rem; }
+  .crumb { padding:2.5rem 0 1.25rem; font-size:.875rem; color:var(--ink-soft); }
+  .crumb a:hover { color:var(--accent); }
+
+  .kicker { font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem; }
+  h1 { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(2.1rem,5.5vw,3.1rem); font-weight:700; line-height:1.12; letter-spacing:-.015em; }
+  .standfirst { font-family:'Source Serif 4',Georgia,serif; font-style:italic; font-size:clamp(1.1rem,2.4vw,1.35rem); line-height:1.55; color:var(--ink-soft); margin-top:1.25rem; }
+
+  .byline { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;
+            border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); margin:2rem 0 2.5rem; padding:.9rem 0; font-size:.9rem; color:var(--ink-soft); }
+  .share-li { display:inline-flex; align-items:center; gap:.45rem; background:#0A66C2; color:#fff; font-weight:600; font-size:.8rem; padding:.5rem .85rem; border-radius:.375rem; }
+  .share-li:hover { background:#004182; }
+  .share-li svg { width:14px; height:14px; fill:currentColor; }
+
+  figure { margin:2.5rem 0; }
+  figure img { border-radius:.5rem; }
+  figcaption { font-size:.8rem; color:var(--ink-soft); margin-top:.6rem; }
+
+  h2 { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(1.5rem,3.2vw,1.9rem); font-weight:700; line-height:1.25; margin:2.75rem 0 1rem; }
+  p { margin-bottom:1.15rem; font-size:1.06rem; }
+  .wrap ul { margin:0 0 1.15rem 1.25rem; }
+  .wrap ul li { margin-bottom:.5rem; font-size:1.06rem; }
+  .wrap p a, .wrap li a { color:var(--accent); text-decoration:underline; text-underline-offset:2px; }
+
+  .box { background:var(--dark); color:#fff; border-radius:.75rem; padding:1.75rem; margin:2.75rem 0; }
+  .box h3 { font-size:1.05rem; font-weight:700; margin-bottom:.6rem; }
+  .box p { color:rgba(255,255,255,0.72); margin-bottom:0; font-size:1rem; }
+
+  .more { border-top:1px solid var(--rule); margin-top:3rem; padding:1.5rem 0 4rem; display:flex; gap:1.5rem; flex-wrap:wrap; font-size:.9rem; }
+  .more a { color:var(--accent); }
+
+  .footer { background:var(--dark-footer); color:rgba(255,255,255,0.55); padding:2.5rem 1.5rem; }
+  .footer-inner { max-width:80rem; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; font-size:.85rem; }
+  .footer-links { display:flex; gap:1.5rem; }
+  .footer-links a:hover { color:#fff; }
+  .footer-logo { height:2rem; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/"><img class="nav-logo" src="/cx-builder-dark.png" alt="CX-Builder"></a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#install">Install</a>
+      <a href="/articles/" class="on">Articles</a>
+      <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a href="/#install" class="nav-cta">Get Started</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="crumb"><a href="/articles/">&larr; All articles</a></div>
+
+  <div class="kicker">Data foundations &bull; Field note</div>
+  <h1>"Which one should I buy?" Make your agent check the spec</h1>
+  <p class="standfirst">Two phones, about $1,900 each, and a customer who wants to take one to the beach. The right answer sits in one character of a product rating, and it's easy to get wrong.</p>
+
+  <div class="byline">
+    <span>David Soden &bull; 5 min read &bull; 23 December 2026</span>
+    <a class="share-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcx-builder.com%2Farticles%2Fone-letter-in-the-spec%2F" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+      Share on LinkedIn
+    </a>
+  </div>
+
+  <figure>
+    <img src="images/hero-phone-in-sand.webp" width="1600" height="900" alt="A smartphone and a pair of sunglasses half buried in beach sand">
+    <figcaption>"Can I take it to the beach?" is a spec question, even when the customer doesn't phrase it as one.</figcaption>
+  </figure>
+
+  <h2>What happened</h2>
+  <p>In August, PCMag put <a href="https://www.pcmag.com/comparisons/google-pixel-11-pro-fold-vs-samsung-galaxy-z-fold-8-the-foldable-crown" target="_blank" rel="noopener noreferrer">Google's Pixel 11 Pro Fold up against Samsung's Galaxy Z Fold 8</a>. Both start around $1,900. The Pixel comes out ahead on memory and cameras, the Samsung on charging speed and a nearly crease-free screen. It's an ordinary buying comparison, the kind customers read before they ask a shop which one to get.</p>
+  <p>The comparison reached us as a short summary in a news feed. That summary gave the Samsung a rating of IPX8, with no dust protection. So we checked. Samsung's <a href="https://www.samsung.com/us/support/answer/ANS10001610" target="_blank" rel="noopener noreferrer">US support page</a> lists the Z Fold8 at IP48. Its <a href="https://www.samsung.com/uk/mobile-phone-buying-guide/most-durable-smartphone/" target="_blank" rel="noopener noreferrer">UK buying guide</a> also says IP48, then lists the same phone under an IPX8 heading further down.</p>
+  <p>The difference is one character. An X means no dust rating is given. A 4 means the phone keeps out objects bigger than 1mm, which still lets in fine sand. We worked from the summary and didn't have the full PCMag text, so we can't say where the X came from.</p>
+
+  <h2>Why this matters to your business</h2>
+  <p>Now put a chat agent on your store and let a customer ask whether the Samsung is fine for a beach holiday. An agent working from a summary might say it has no dust protection at all. One that sees "IP48, dust and water resistant" might say yes. Samsung's own footnote says the phone is not dust or sand resistant and isn't advised for beach or pool use.</p>
+  <p>That second answer makes the sale. It also sets up a return, a repair the warranty may not cover, and a customer holding a chat transcript in which your shop told them it would be fine. You carry the cost of that sentence, whoever wrote the summary behind it.</p>
+  <p>Phones are only the example. A mattress has a weight limit, a car seat has an age range, and a software plan has a user cap. Every catalog has a few facts where a small slip changes what the customer should buy.</p>
+
+  <figure>
+    <img src="images/shopkeeper-explaining-product.webp" width="1400" height="787" alt="A shopkeeper in an apron going over the packaging of a product with a customer" loading="lazy">
+    <figcaption>Good shop staff turn the box around and read it. A chat agent should do the same.</figcaption>
+  </figure>
+
+  <h2>Why this is a CX-Builder use case</h2>
+  <p>"Which one should I buy?" is a good question to hand to an agent. It comes in all day, the answer depends on the customer, and most of the facts are already written down. What the agent needs is a rule about where those facts come from.</p>
+  <p>In CX-Builder you can build a buying assistant that asks what the customer plans to do with the product, then looks up both items in your own approved product data. It answers with the trade-off, quotes the rating as the maker wrote it, and includes the maker's warning along with it. Reviews and summaries can still help with opinions, such as which screen is nicer for films. They don't get to supply a rating, a limit or a price.</p>
+  <p>When two sources disagree, the agent shouldn't pick a winner. It tells the customer it's checking, and the question goes to a person on your team. They settle it once and correct the product record, so the next customer gets the right answer straight away.</p>
+
+  <h2>What this looks like if you build it</h2>
+  <p>It's one agentflow with two kinds of source kept apart. Hard facts live in a product table that a tool looks up by product ID, with the source page and the date it was last checked stored beside each value. Manuals, warranty terms and buying guides go into a vector store, where retrieval handles the looser questions. A structured output step makes the agent list each spec it's about to quote, and a condition compares that list with the table before the reply goes out. A mismatch or a missing value goes to a human-in-the-loop step.</p>
+  <p>The table takes the most work, and you don't have to fill it all at once. Start with the products that come back most often.</p>
+
+  <figure>
+    <img src="images/reading-the-label.webp" width="1400" height="787" alt="A woman in a shop reading the label on a bottle she is holding" loading="lazy">
+    <figcaption>The fact that decides the purchase is often in the small print.</figcaption>
+  </figure>
+
+  <div class="box">
+    <h3>The takeaway</h3>
+    <p>Pull last quarter's returns marked "not as described" and find the ten products that show up most. For each one, write down the two or three facts a buyer has to get right, copy them from the maker's own page, and note the date. Then ask your chat agent about all ten. Any answer that doesn't match your list is one to fix before the January returns arrive.</p>
+  </div>
+
+  <div class="more">
+    <a href="/articles/">All articles</a>
+    <a href="/#install">Install CX-Builder</a>
+    <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <img class="footer-logo" src="/cx-builder-dark.png" alt="CX-Builder">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/articles/">Articles</a>
+      <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://ainews.davidsoden.com/" target="_blank" rel="noopener noreferrer">AI News</a>
+    </div>
+    <span>&copy; 2026 CX-Builder</span>
+  </div>
+</footer>
+
+</body>
+</html>
