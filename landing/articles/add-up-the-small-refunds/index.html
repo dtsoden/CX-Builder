@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CBL2K7674N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CBL2K7674N');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your agent's refund limit resets on every single request</title>
+<meta name="description" content="A $50 refund limit checks one request at a time. Five small credits to the same customer all pass. Give your AI agent a running total it has to check first.">
+<link rel="canonical" href="https://cx-builder.com/articles/add-up-the-small-refunds/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://cx-builder.com/articles/add-up-the-small-refunds/">
+<meta property="og:site_name" content="CX-Builder">
+<meta property="og:title" content="Your agent's refund limit resets on every single request">
+<meta property="og:description" content="A $50 refund limit checks one request at a time. Five small credits to the same customer all pass. Give your AI agent a running total it has to check first.">
+<meta property="og:image" content="https://cx-builder.com/articles/add-up-the-small-refunds/images/hero-coins-from-a-jar.webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Black and white photo of a large pile of coins spilling out of a glass jar">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your agent's refund limit resets on every single request">
+<meta name="twitter:description" content="A $50 refund limit checks one request at a time. Five small credits to the same customer all pass. Give your AI agent a running total it has to check first.">
+<meta name="twitter:image" content="https://cx-builder.com/articles/add-up-the-small-refunds/images/hero-coins-from-a-jar.webp">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Your agent's refund limit resets on every single request",
+  "description": "A $50 refund limit checks one request at a time. Five small credits to the same customer all pass. Give your AI agent a running total it has to check first.",
+  "image": "https://cx-builder.com/articles/add-up-the-small-refunds/images/hero-coins-from-a-jar.webp",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "author": { "@type": "Person", "name": "David Soden" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CX-Builder",
+    "logo": { "@type": "ImageObject", "url": "https://cx-builder.com/cx-builder-dark.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://cx-builder.com/articles/add-up-the-small-refunds/" }
+}
+</script>
+
+<link rel="icon" type="image/png" href="/cx-avitar-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  :root {
+    --accent:#5CA7DC; --dark:#020C12; --dark-footer:#010810;
+    --ink:#12212B; --ink-soft:#4A5B66; --rule:#E2E8ED;
+  }
+  body { font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; background:#fff; color:var(--ink); -webkit-font-smoothing:antialiased; line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+  img { max-width:100%; height:auto; display:block; }
+  svg { width:100%; }
+
+  /* header / footer: dark, matches cx-builder.com */
+  .nav { background:rgba(2,12,18,0.96); border-bottom:1px solid rgba(255,255,255,0.06); position:sticky; top:0; z-index:50; }
+  .nav-inner { max-width:80rem; margin:0 auto; display:flex; align-items:center; justify-content:space-between; height:4rem; padding:0 1.5rem; }
+  .nav-logo { height:2.88rem; margin:-0.75rem 0; }
+  .nav-links { display:flex; align-items:center; gap:2rem; }
+  .nav-links a { font-size:0.875rem; color:rgba(255,255,255,0.6); transition:color .2s; }
+  .nav-links a:hover, .nav-links a.on { color:#fff; }
+  .nav-cta { border-radius:.5rem; padding:.5rem 1rem; font-size:.875rem; font-weight:600; background:var(--accent); color:var(--dark); }
+
+  .wrap { max-width:46rem; margin:0 auto; padding:0 1.5rem; }
+  .crumb { padding:2.5rem 0 1.25rem; font-size:.875rem; color:var(--ink-soft); }
+  .crumb a:hover { color:var(--accent); }
+
+  .kicker { font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem; }
+  h1 { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(2.1rem,5.5vw,3.1rem); font-weight:700; line-height:1.12; letter-spacing:-.015em; }
+  .standfirst { font-family:'Source Serif 4',Georgia,serif; font-style:italic; font-size:clamp(1.1rem,2.4vw,1.35rem); line-height:1.55; color:var(--ink-soft); margin-top:1.25rem; }
+
+  .byline { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;
+            border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); margin:2rem 0 2.5rem; padding:.9rem 0; font-size:.9rem; color:var(--ink-soft); }
+  .share-li { display:inline-flex; align-items:center; gap:.45rem; background:#0A66C2; color:#fff; font-weight:600; font-size:.8rem; padding:.5rem .85rem; border-radius:.375rem; }
+  .share-li:hover { background:#004182; }
+  .share-li svg { width:14px; height:14px; fill:currentColor; }
+
+  figure { margin:2.5rem 0; }
+  figure img { border-radius:.5rem; }
+  figcaption { font-size:.8rem; color:var(--ink-soft); margin-top:.6rem; }
+
+  h2 { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(1.5rem,3.2vw,1.9rem); font-weight:700; line-height:1.25; margin:2.75rem 0 1rem; }
+  p { margin-bottom:1.15rem; font-size:1.06rem; }
+  .wrap ul { margin:0 0 1.15rem 1.25rem; }
+  .wrap ul li { margin-bottom:.5rem; font-size:1.06rem; }
+  .wrap p a, .wrap li a { color:var(--accent); text-decoration:underline; text-underline-offset:2px; }
+
+  .box { background:var(--dark); color:#fff; border-radius:.75rem; padding:1.75rem; margin:2.75rem 0; }
+  .box h3 { font-size:1.05rem; font-weight:700; margin-bottom:.6rem; }
+  .box p { color:rgba(255,255,255,0.72); margin-bottom:0; font-size:1rem; }
+
+  .more { border-top:1px solid var(--rule); margin-top:3rem; padding:1.5rem 0 4rem; display:flex; gap:1.5rem; flex-wrap:wrap; font-size:.9rem; }
+  .more a { color:var(--accent); }
+
+  .footer { background:var(--dark-footer); color:rgba(255,255,255,0.55); padding:2.5rem 1.5rem; }
+  .footer-inner { max-width:80rem; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; font-size:.85rem; }
+  .footer-links { display:flex; gap:1.5rem; }
+  .footer-links a:hover { color:#fff; }
+  .footer-logo { height:2rem; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/"><img class="nav-logo" src="/cx-builder-dark.png" alt="CX-Builder"></a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#install">Install</a>
+      <a href="/articles/" class="on">Articles</a>
+      <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a href="/#install" class="nav-cta">Get Started</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="crumb"><a href="/articles/">&larr; All articles</a></div>
+
+  <div class="kicker">Agent security &bull; Field note</div>
+  <h1>Your agent's refund limit resets on every single request</h1>
+  <p class="standfirst">Most limits on AI agents look at one action and forget it. A customer who gets five small credits in a week never trips the rule, and neither does the agent handing them out.</p>
+
+  <div class="byline">
+    <span>David Soden &bull; 5 min read &bull; 25 December 2026</span>
+    <a class="share-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcx-builder.com%2Farticles%2Fadd-up-the-small-refunds%2F" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+      Share on LinkedIn
+    </a>
+  </div>
+
+  <figure>
+    <img src="images/hero-coins-from-a-jar.webp" width="1600" height="900" alt="Black and white photo of a large pile of coins spilling out of a glass jar">
+    <figcaption>Each coin is too small to argue about. The pile is another matter.</figcaption>
+  </figure>
+
+  <h2>What happened</h2>
+  <p>AWS has <a href="https://www.infoq.com/news/2026/08/aws-dogwood-agent-policy/" target="_blank" rel="noopener noreferrer">open-sourced Dogwood</a>, a language for writing rules about what an AI agent may do. InfoQ covered the release in August. AWS already had a rule language called Cedar, which looks at one request, says yes or no, and gives the same answer whatever came before it. Dogwood adds memory. Its rules can look back over what the agent has already done, so you can write "only after someone approved it" or "only while the total stays under this amount."</p>
+  <p>The InfoQ piece includes an example that any finance manager will recognize. Set a $5,000 cap, then have an agent send three $2,000 transfers at the same moment. If the rule adds up transfers that have finished, it sees zero and lets all three through, for $6,000. If it adds up transfers that have been requested, it stops the third.</p>
+  <p>Dogwood is early. AWS supports it in its own AgentCore Policy service, but says the open-source interpreter is for testing and shouldn't be running production decisions. You don't need to adopt it to use the idea.</p>
+
+  <h2>Why this matters to your business</h2>
+  <p>Say your support agent can give a goodwill credit of up to $50 without asking anyone. A customer writes in on Monday about a late delivery and gets $40. On Wednesday they mention a dented box, and that's another $40. By the following Monday they've had five credits, $200 in all, and every one of them was inside the limit. A rep who took all five would've noticed the name by the third. The agent starts each conversation fresh unless you give it a reason not to.</p>
+  <p>Some of those customers had a bad week and deserve every dollar. Others have worked out that a new chat means a new allowance. Your limit can't tell them apart, because it was never asked to look at more than one request.</p>
+  <p>We've written before that <a href="/articles/the-amount-decides/">an agent's permissions should depend on the amount</a>. That rule catches the $4,000 refund. It does nothing about a hundred $40 ones, and those are harder to spot because no single line in the report looks odd.</p>
+
+  <figure>
+    <img src="images/couple-at-checkout.webp" width="1400" height="788" alt="A couple paying with a phone at a supermarket checkout while a cashier serves them" loading="lazy">
+    <figcaption>A cashier serves one customer at a time. An agent can be talking to the same customer in three windows.</figcaption>
+  </figure>
+
+  <p>Speed makes it worse. A person issues one refund, then the next. An agent can be handling a chat, an email and a web form from the same customer in the same second, and each of those conversations believes it's the only one. That's the three-transfer problem from the InfoQ example, at your own refund desk.</p>
+
+  <h2>Why this is a CX-Builder use case</h2>
+  <p>The fix is a running total that lives outside the conversation, with a check the agent can't skip. CX-Builder lets you put that check in the flow, between the agent proposing a credit and the credit being issued.</p>
+  <p>The agent proposes $40 for this customer. Before anything is paid, the flow looks up what that customer has been given in the last 30 days, adds the new request, and compares the sum with your limit. Under the limit, the credit goes out and the customer hears about it straight away. Over it, the run pauses and a supervisor sees the whole history on one screen: five requests, the dates, the reasons and the total. They might well approve it. At least they'll know it's the fifth.</p>
+  <p>Keep a second total for the agent itself. If it normally gives away $600 a day and it's at $2,000 by lunch, something has changed, and you want the flow to start asking for approval before the afternoon does the same again. CX-Builder is self-hosted, so both totals can sit in your own database, next to the order data your finance team already trusts.</p>
+
+  <figure>
+    <img src="images/handwritten-ledger.webp" width="1280" height="720" alt="Close-up of an old ledger page with handwritten entries and columns of figures" loading="lazy">
+    <figcaption>Bookkeepers solved this with a line for every entry and a balance at the bottom.</figcaption>
+  </figure>
+
+  <h2>What this looks like if you build it</h2>
+  <p>It's one agentflow and one small table. The agent returns a structured proposal with customer, amount and reason. An HTTP step sends it to a small service in front of your database, which handles one request per customer at a time, writes it down as pending and returns the new total. A condition node reads that total and sends the run either to the refund tool or to a human input node. When the refund succeeds, the line is marked paid. If it fails or gets rejected, the line is released so it stops counting against the customer.</p>
+  <p>The order matters. Write the pending line first and pay second, because a total built only from completed refunds is blind to the ones still in progress. Let the database do the adding too, since a model asked to remember a running total will sooner or later get it wrong. Then test it by sending three requests for one customer at the same instant and checking that the third one stops.</p>
+
+  <div class="box">
+    <h3>The takeaway</h3>
+    <p>Export the last 90 days of credits and refunds, group them by customer, and sort by count instead of amount. Look at the top twenty. If several customers got more in small pieces than you'd ever approve in one go, your limit is only checking the pieces. Set a 30-day total per customer and a daily total per agent, and put both in front of the refund tool this quarter.</p>
+  </div>
+
+  <div class="more">
+    <a href="/articles/">All articles</a>
+    <a href="/#install">Install CX-Builder</a>
+    <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <img class="footer-logo" src="/cx-builder-dark.png" alt="CX-Builder">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/articles/">Articles</a>
+      <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://ainews.davidsoden.com/" target="_blank" rel="noopener noreferrer">AI News</a>
+    </div>
+    <span>&copy; 2026 CX-Builder</span>
+  </div>
+</footer>
+
+</body>
+</html>
