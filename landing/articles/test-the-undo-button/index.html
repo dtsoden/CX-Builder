@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CBL2K7674N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CBL2K7674N');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your AI agent needs an undo button you have actually tested</title>
+<meta name="description" content="An AI agent can repeat one mistake across hundreds of customers before lunch. Work out which of its actions you can reverse, then practise reversing them.">
+<link rel="canonical" href="https://cx-builder.com/articles/test-the-undo-button/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://cx-builder.com/articles/test-the-undo-button/">
+<meta property="og:site_name" content="CX-Builder">
+<meta property="og:title" content="Your AI agent needs an undo button you have actually tested">
+<meta property="og:description" content="An AI agent can repeat one mistake across hundreds of customers before lunch. Work out which of its actions you can reverse, then practise reversing them.">
+<meta property="og:image" content="https://cx-builder.com/articles/test-the-undo-button/images/hero-pencil-eraser.webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Close-up of the eraser end of a yellow pencil rubbing a white page, with shavings scattered around it">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your AI agent needs an undo button you have actually tested">
+<meta name="twitter:description" content="An AI agent can repeat one mistake across hundreds of customers before lunch. Work out which of its actions you can reverse, then practise reversing them.">
+<meta name="twitter:image" content="https://cx-builder.com/articles/test-the-undo-button/images/hero-pencil-eraser.webp">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Your AI agent needs an undo button you have actually tested",
+  "description": "An AI agent can repeat one mistake across hundreds of customers before lunch. Work out which of its actions you can reverse, then practise reversing them.",
+  "image": "https://cx-builder.com/articles/test-the-undo-button/images/hero-pencil-eraser.webp",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "author": { "@type": "Person", "name": "David Soden" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CX-Builder",
+    "logo": { "@type": "ImageObject", "url": "https://cx-builder.com/cx-builder-dark.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://cx-builder.com/articles/test-the-undo-button/" }
+}
+</script>
+
+<link rel="icon" type="image/png" href="/cx-avitar-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  :root {
+    --accent:#5CA7DC; --dark:#020C12; --dark-footer:#010810;
+    --ink:#12212B; --ink-soft:#4A5B66; --rule:#E2E8ED;
+  }
+  body { font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; background:#fff; color:var(--ink); -webkit-font-smoothing:antialiased; line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+  img { max-width:100%; height:auto; display:block; }
+  svg { width:100%; }
+
+  /* header / footer: dark, matches cx-builder.com */
+  .nav { background:rgba(2,12,18,0.96); border-bottom:1px solid rgba(255,255,255,0.06); position:sticky; top:0; z-index:50; }
+  .nav-inner { max-width:80rem; margin:0 auto; display:flex; align-items:center; justify-content:space-between; height:4rem; padding:0 1.5rem; }
+  .nav-logo { height:2.88rem; margin:-0.75rem 0; }
+  .nav-links { display:flex; align-items:center; gap:2rem; }
+  .nav-links a { font-size:0.875rem; color:rgba(255,255,255,0.6); transition:color .2s; }
+  .nav-links a:hover, .nav-links a.on { color:#fff; }
+  .nav-cta { border-radius:.5rem; padding:.5rem 1rem; font-size:.875rem; font-weight:600; background:var(--accent); color:var(--dark); }
+
+  .wrap { max-width:46rem; margin:0 auto; padding:0 1.5rem; }
+  .crumb { padding:2.5rem 0 1.25rem; font-size:.875rem; color:var(--ink-soft); }
+  .crumb a:hover { color:var(--accent); }
+
+  .kicker { font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem; }
+  h1 { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(2.1rem,5.5vw,3.1rem); font-weight:700; line-height:1.12; letter-spacing:-.015em; }
+  .standfirst { font-family:'Source Serif 4',Georgia,serif; font-style:italic; font-size:clamp(1.1rem,2.4vw,1.35rem); line-height:1.55; color:var(--ink-soft); margin-top:1.25rem; }
+
+  .byline { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;
+            border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); margin:2rem 0 2.5rem; padding:.9rem 0; font-size:.9rem; color:var(--ink-soft); }
+  .share-li { display:inline-flex; align-items:center; gap:.45rem; background:#0A66C2; color:#fff; font-weight:600; font-size:.8rem; padding:.5rem .85rem; border-radius:.375rem; }
+  .share-li:hover { background:#004182; }
+  .share-li svg { width:14px; height:14px; fill:currentColor; }
+
+  figure { margin:2.5rem 0; }
+  figure img { border-radius:.5rem; }
+  figcaption { font-size:.8rem; color:var(--ink-soft); margin-top:.6rem; }
+
+  h2 { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(1.5rem,3.2vw,1.9rem); font-weight:700; line-height:1.25; margin:2.75rem 0 1rem; }
+  p { margin-bottom:1.15rem; font-size:1.06rem; }
+  .wrap ul { margin:0 0 1.15rem 1.25rem; }
+  .wrap ul li { margin-bottom:.5rem; font-size:1.06rem; }
+  .wrap p a, .wrap li a { color:var(--accent); text-decoration:underline; text-underline-offset:2px; }
+
+  .box { background:var(--dark); color:#fff; border-radius:.75rem; padding:1.75rem; margin:2.75rem 0; }
+  .box h3 { font-size:1.05rem; font-weight:700; margin-bottom:.6rem; }
+  .box p { color:rgba(255,255,255,0.72); margin-bottom:0; font-size:1rem; }
+
+  .more { border-top:1px solid var(--rule); margin-top:3rem; padding:1.5rem 0 4rem; display:flex; gap:1.5rem; flex-wrap:wrap; font-size:.9rem; }
+  .more a { color:var(--accent); }
+
+  .footer { background:var(--dark-footer); color:rgba(255,255,255,0.55); padding:2.5rem 1.5rem; }
+  .footer-inner { max-width:80rem; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; font-size:.85rem; }
+  .footer-links { display:flex; gap:1.5rem; }
+  .footer-links a:hover { color:#fff; }
+  .footer-logo { height:2rem; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/"><img class="nav-logo" src="/cx-builder-dark.png" alt="CX-Builder"></a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#install">Install</a>
+      <a href="/articles/" class="on">Articles</a>
+      <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a href="/#install" class="nav-cta">Get Started</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="crumb"><a href="/articles/">&larr; All articles</a></div>
+
+  <div class="kicker">Governance &bull; Field note</div>
+  <h1>Your AI agent needs an undo button you have actually tested</h1>
+  <p class="standfirst">Most teams check what an agent is allowed to do. Fewer have checked whether they can reverse it, for every customer it touched, on the same day they find out.</p>
+
+  <div class="byline">
+    <span>David Soden &bull; 5 min read &bull; 28 December 2026</span>
+    <a class="share-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcx-builder.com%2Farticles%2Ftest-the-undo-button%2F" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+      Share on LinkedIn
+    </a>
+  </div>
+
+  <figure>
+    <img src="images/hero-pencil-eraser.webp" width="1600" height="900" alt="Close-up of the eraser end of a yellow pencil rubbing a white page, with shavings scattered around it">
+    <figcaption>Pencils ship with the fix attached. Most agents don't.</figcaption>
+  </figure>
+
+  <h2>What happened</h2>
+  <p>In August, OpenAI president Greg Brockman published a post telling security teams to start using AI agents now, before attackers get further ahead. <a href="https://www.computerworld.com/article/4210729/openai-presidents-blog-pushing-agentic-ai-most-notable-for-what-it-did-not-say.html" target="_blank" rel="noopener noreferrer">Computerworld asked analysts and security chiefs</a> what they made of it. Several agreed with the advice and pointed out that OpenAI sells the tools it recommends.</p>
+  <p>The most useful comment came from Mike Wilkes, enterprise CISO at Aikido Security, who looked at what the post left out. "Every consequential agent action needs blast-radius limits, an audit trail and a tested, near-immediate rollback path," he said. In plain terms: cap how much damage one mistake can do, write down what the agent did, and be able to put it back quickly.</p>
+  <p>He was talking about security agents. The same list works for the one answering your customers, and the word in it that gets skipped is "tested."</p>
+
+  <h2>Why this matters to your business</h2>
+  <p>Say someone updates your returns policy on a Tuesday morning and gets one line wrong. The agent reads it and starts cancelling orders it should have held. A person making that mistake might get through a dozen before a colleague notices. The agent could work through 300 by lunch, politely, and every one of those customers has a confirmation in their inbox.</p>
+  <p>Switching the agent off takes a minute. Then someone has to answer three harder questions: which 300 customers, what did each record say before, and who is going to fix them? If the answers are spread over a chat log, a CRM and an order system, your team will spend the week rebuilding the morning by hand.</p>
+  <p>Some actions also can't be taken back at all. You can remove a tag or restore an old address in seconds. You can reopen a cancelled order only until the stock goes to somebody else. An email that has been sent stays sent, and the best you can do is send a second one. Those three deserve different rules, but many agents are set up with one permission that covers them all.</p>
+
+  <figure>
+    <img src="images/letter-into-mailbox.webp" width="1400" height="787" alt="A hand pushing a stamped white envelope into a wall of metal mailboxes" loading="lazy">
+    <figcaption>Some actions have no undo. Those are the ones to hold for a person.</figcaption>
+  </figure>
+
+  <h2>Why this is a CX-Builder use case</h2>
+  <p>Undo has to be designed into the flow, because you can't restore a value nobody saved. In CX-Builder you decide what happens around each action the agent takes, so you can add the saving step and the reversing step at the same time as the action itself.</p>
+  <p>Start by sorting the agent's actions into three groups. Actions you can reverse cleanly run on their own, as long as the old value is saved first. Actions you can reverse only for a while also run, with a short delay where the business allows it, so a cancellation sits for 30 minutes before it reaches the warehouse. Actions you can't reverse stop at a human-in-the-loop step, and a person approves them.</p>
+  <p>Then cap the batch. If the agent normally cancels 20 orders a day, have the flow stop and ask at 40. The cap decides how long your worst cleanup can be, and you get to choose that number in advance.</p>
+
+  <h2>What this looks like if you build it</h2>
+  <p>Put every write behind a small sequence. An HTTP step reads the current record and saves it to a change log in your own database, along with the customer, the run and the time. A condition node checks the day's count against the cap and sends anything over it, or anything that can't be reversed, to a human input node. Only then does the tool make the change.</p>
+  <p>The undo is a second flow. It takes a time window, pulls the matching lines from the change log, and loops through them putting the old values back. It should skip any record that has changed again since, and list those for a person, because the customer may have already called and had it fixed. Leave the language model out of this one. Restoring a saved value is a job for plain steps that behave the same way every time.</p>
+
+  <figure>
+    <img src="images/handing-over-boxes.webp" width="1400" height="787" alt="Two people passing a pair of labelled cardboard boxes between them in a doorway" loading="lazy">
+    <figcaption>Shops plan for returns before the first sale. An agent's changes need the same planning.</figcaption>
+  </figure>
+
+  <p>Test it on copies of real records. Let the agent change 50 of them, run the undo, and compare every field with where it started. The first attempt will probably turn up something you forgot, such as a loyalty balance that moved or a notification that went out when the order reopened. Better to find that with test data.</p>
+
+  <div class="box">
+    <h3>The takeaway</h3>
+    <p>List every action your agent can take and write next to each one how you would reverse it, who would do it and how long it would take. Any line you can't fill in goes behind a human approval this week. Then pick the most common action you can reverse, run a drill on 50 test records this quarter, and time it from "something is wrong" to "everyone is back where they were."</p>
+  </div>
+
+  <div class="more">
+    <a href="/articles/">All articles</a>
+    <a href="/#install">Install CX-Builder</a>
+    <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <img class="footer-logo" src="/cx-builder-dark.png" alt="CX-Builder">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/articles/">Articles</a>
+      <a href="https://github.com/dtsoden/cx-builder" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://ainews.davidsoden.com/" target="_blank" rel="noopener noreferrer">AI News</a>
+    </div>
+    <span>&copy; 2026 CX-Builder</span>
+  </div>
+</footer>
+
+</body>
+</html>
